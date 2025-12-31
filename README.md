@@ -2,7 +2,7 @@
 
 Proyecto demostrativo de una página web para inmobiliarias, desarrollado con **HTML, CSS y JavaScript**.
 
-![Vista previa](img/vista.png)
+![Vista previa](img/vista2.png)
 
 ## 📌 Descripción
 Sitio web moderno para mostrar propiedades, contacto directo y diseño adaptable a celular y PC.

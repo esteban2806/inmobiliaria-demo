@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inmobiliaria Demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">Inmobiliaria Demo</div>
+    <nav class="nav">
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        <ul id="menu-list">
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#propiedades">Propiedades</a></li>
+            <li><a href="#">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="filtro">
+    <select id="tipoFiltro" onchange="filtrar()">
+        <option value="todos">Todas</option>
+        <option value="Casa">Casa</option>
+        <option value="Departamento">Departamento</option>
+    </select>
+</section>
+
+<section id="propiedades">
+    <h2>Propiedades Disponibles</h2>
+    <div id="contenedor-propiedades"></div>
+</section>
+<section class="hero">
+    <div class="hero-content">
+        <h1>Encuentra tu próximo hogar</h1>
+        <p>Propiedades exclusivas en las mejores zonas</p>
+    </div>
+</section>
+
+
+<footer class="footer">
+    <p>© 2025 Inmobiliaria Demo</p>
+    <p>Ventas y alquileres</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

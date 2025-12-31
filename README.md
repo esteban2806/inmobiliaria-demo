@@ -1,25 +1,28 @@
-# 🏢 Demostración Inmobiliaria – Página Web
+# 🏢 Inmobiliaria Demo – Página Web
 
-Proyecto demostrativo de una página web para inmobiliarias, desarrollado con **HTML, CSS y JavaScript**.
+Proyecto demostrativo de una página web para inmobiliarias, desarrollada con HTML, CSS y JavaScript.
 
 ![Vista previa](img/vista2.png)
 
 ## 📌 Descripción
-Sitio web moderno para mostrar propiedades, contacto directo y diseño adaptable a celular y PC.
+Sitio web moderno y responsive para mostrar propiedades inmobiliarias, con información clara y contacto directo por WhatsApp.
 
-## 👥 Ideal para
+## 🏘️ Ideal para
 - Inmobiliarias
-- Agentes de bienes raíces
-- Constructoras
+- Agentes inmobiliarios
+- Proyectos de vivienda
+- Ventas y alquileres
 
-## ⚙️ Tecnologías
+## ⚙️ Funcionalidades
+- Listado de propiedades
+- Diseño adaptable a celular y PC
+- Botón de contacto por WhatsApp
+- Carga rápida
+
+## 🛠️ Tecnologías
 - HTML5
 - CSS3
 - JavaScript
 
 ## 🌐 Demo en vivo
 https://esteban2806.github.io/inmobiliaria-demo/
-
-📞 Contacto Si necesitas una página web para tu negocio:
-
-📱WhatsApp: 906 202 457 📧Correo: tapiaingaharold@gmail.com
